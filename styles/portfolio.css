@@ -30,6 +30,7 @@ font-style: bolder ;
 .section-heading {
   max-width:827px ;
   text-align: center;
+  margin: 0 auto;
 }
 .section-heading h2{
 font-size: 35px;
@@ -58,7 +59,7 @@ margin-bottom: 30px;
   nav{
     width: 71%;
     max-width: 1140px;
-    /* border: 1px solid black; */
+  
     margin: 0 auto;
     margin-left: auto;
     display: flex;
@@ -147,5 +148,42 @@ justify-content: space-around;
 }
 #about .about-container .about-info p{
    font-size:18px;
+  color:#757575 ;
+}
+#skills .skill-container{
+  width: 71%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding-top: 130px;
+
+}
+#skills .skill-container .skill-info{
+  margin-top: 50px;
+  display: flex;
+  gap: 24px;
+ 
+}
+.skill-container .skill-info .skill-card {
+  max-width: 267px;
+  padding: 30px;
+   /* border: 1px solid black; */
+   box-shadow:0 6px 50px 0 #00000027 ;
+
+}
+.skill-container .skill-info .skill-card img{
+  max-width: 44px;
+  margin-bottom: 30px;
+  
+}
+.skill-info .skill-card h3{
+  font-size: 20px;
+  color: #181818;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+.skill-info .skill-card p{
+  font-size: 16px;
+  line-height: 28px;
   color: #757575;
+  
 }
