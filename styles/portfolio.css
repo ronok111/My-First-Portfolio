@@ -44,6 +44,9 @@ margin-bottom: 30px;
   margin-bottom: 30px;
   line-height: 30px;
 }
+.text-center{
+  text-align:center ;
+}
 
 
 /* main style */
@@ -116,7 +119,7 @@ margin-bottom: 30px;
   max-width: 584px;
 vertical-align: middle;
 }
-#about{
+#about,#skills, #resume{
   padding-top: 130px;
   
   
@@ -166,8 +169,8 @@ justify-content: space-around;
 .skill-container .skill-info .skill-card {
   max-width: 267px;
   padding: 30px;
-   /* border: 1px solid black; */
-   box-shadow:0 6px 50px 0 #00000027 ;
+  
+   box-shadow:0 6px 50px 0 #00000024 ;
 
 }
 .skill-container .skill-info .skill-card img{
@@ -187,3 +190,46 @@ justify-content: space-around;
   color: #757575;
   
 }
+#resume .resume-container{
+  width: 71%;
+  max-width: 1140px;
+  margin: 113px auto 0;
+
+  display: flex;
+  gap: 24px;
+}
+.resume-container .section-title{
+  font-size: 30px;
+  font-weight: bold;
+  padding-bottom: 30px;
+  color: #474747;
+}
+.resume-card {
+  width: 511px;
+  margin-right: 47px;
+}
+.resume-card .card-title{
+  font-size: 25px;
+  font-weight: bold;
+  color: #474747;
+  margin-bottom: 10px;
+}
+.resume-card .card-info{
+  font-size: 20px;
+  font-weight: 600px;
+  color: #757575;
+  margin-bottom: 20px;
+}
+.resume-card .card-text{
+  font-size: 16px;
+  line-height: 28px;
+  color: #757575;
+  margin-bottom: 30px;
+}
+hr{
+  margin-bottom: 30px ;
+  color: #D1D1D1;
+}
+
+
+
